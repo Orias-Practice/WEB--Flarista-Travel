@@ -276,10 +276,10 @@ window.onload = function () {
 };
 
 function addFontAwesome() {
-    if (!document.querySelector(`link[href="../font-awesome-6.6.0-pro-full-main/css/all.css"]`)) {
+    if (!document.querySelector(`link[href="../assets/css/all.css"]`)) {
         let link = document.createElement('link');
         link.rel = 'stylesheet';
-        link.href = '../font-awesome-6.6.0-pro-full-main/css/all.css';
+        link.href = '../assets/css/all.css';
         document.head.appendChild(link);
     }
 }
@@ -544,7 +544,7 @@ function addJS(file) {
 // Xóa CSS JS 
 function clearPreviousResources() {
     const cssToKeep = [
-        '../font-awesome-6.6.0-pro-full-main/css/all.css',
+        '../assets/css/all.css',
         '../General/reset.css',
         'main.css',
         'Banner.css',
